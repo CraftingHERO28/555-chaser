@@ -8,7 +8,7 @@ Item,Name / Component,Quantity,Where to Buy,Part Search Term / Notes,Unit Price 
 7,"IC Sockets (1x 8-pin, 1x 16-pin)",2,Reichelt Elektronik,GS 8 & GS 16,0.04/0.07,0.11,https://www.reichelt.de/de/de/shop/produkt/ic-sockel_8-polig_doppelter_federkontakt-8230 | https://www.reichelt.de/de/de/shop/produkt/ic-sockel_16-polig_doppelter_federkontakt-8208
 8,Pin Header (2-pin 2.54mm Power Input),1,Reichelt Elektronik,"SL 1X40G 2,54",0.30,0.30,https://www.reichelt.de/de/de/shop/produkt/40pol_stiftleiste_gerade_rm_2_54-19506
 9,"USB 2.0 cable, A plug to Micro B plug, 1.0 m",1,Reichelt,"USB 2.0 cable, A plug to Micro B plug, 1.0 m",1.40,1.40,https://www.reichelt.de/de/de/shop/produkt/usb_2_0_kabel_a_stecker_auf_micro_b_stecker_1_0_m-202263 | I WILL CUT OFF THE MICRO B PORTr
-10,Custom Mountain PCBs (5 pcs minimum),5,JLCPCB,Upload Gerber on jlcpcb.com,1.25,4,
+10,Custom Mountain PCBs (5 pcs minimum),5,JLCPCB,Upload Gerber on jlcpcb.com,0.8,4,
 -,Shipping Fee (Reichelt Elektronik),1,Reichelt Elektronik,Standard Shipping (Germany),5.95,5.95,
 -,Shipping Fee (JLCPCB to Germany),1,JLCPCB,Global Mail / Standard Shipping,6.64,6.64,
 TOTAL,Complete Project Cost (incl. all shipping),-,-,-,-,"21,49€ (+ 3€) == $24.12 - $27,48",
